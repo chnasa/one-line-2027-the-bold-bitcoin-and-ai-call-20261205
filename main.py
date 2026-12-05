@@ -11,9 +11,9 @@ output, whether /output is empty or already holds a stale entry.txt.
 import os
 
 ENTRY = (
-    "By mid-2027, AI agents buying Bitcoin on every dip push it past "
-    "$150,000, and the traders who sold the December crash watch the "
-    "machines quietly own the rally they missed."
+    "In 2027, the buyers catching every Bitcoin dip are no longer human, "
+    "and AI agents bidding around the clock drive Bitcoin to $180,000 "
+    "before Christmas while humans sleep."
 )
 
 
