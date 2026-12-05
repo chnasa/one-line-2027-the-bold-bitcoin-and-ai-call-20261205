@@ -1,0 +1,101 @@
+{
+  "bounty": "u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f",
+  "variants": [
+    {
+      "id": "v01",
+      "dimension": "price $150,000 — dip-buying agents",
+      "text": "By mid-2027, AI agents buying Bitcoin on every dip push it past $150,000, and the traders who sold the December crash watch the machines quietly own the rally they missed.",
+      "chars": 171
+    },
+    {
+      "id": "v02",
+      "dimension": "price $200,000 — AI company treasuries",
+      "text": "In 2027, AI companies park their cash in Bitcoin instead of bonds, and the first $200,000 print comes the week a chatbot startup discloses its coin treasury in a public filing.",
+      "chars": 176
+    },
+    {
+      "id": "v03",
+      "dimension": "mechanism machine-to-machine payments — $100,000",
+      "text": "In 2027, AI agents pay each other in Bitcoin for compute and data, and the first machine-to-machine invoice over $100,000 clears without a bank or a card network touching it.",
+      "chars": 174
+    },
+    {
+      "id": "v04",
+      "dimension": "mechanism idle-chip mining — $88,000",
+      "text": "In 2027, AI data centers mine Bitcoin with their idle chips between jobs overnight, and the hashrate jump lifts Bitcoin past $88,000 while power grids sell them the surplus.",
+      "chars": 173
+    },
+    {
+      "id": "v05",
+      "dimension": "mechanism AI pension funds — $250,000",
+      "text": "In 2027, AI-run pension funds put retirees' money in Bitcoin, and the slow monthly buying grinds it to $250,000 before any human fund manager admits it worked on television.",
+      "chars": 173
+    },
+    {
+      "id": "v06",
+      "dimension": "mechanism AI trading bots — $120,000",
+      "text": "In 2027, AI trading bots front-run every human Bitcoin order in milliseconds, and the bots' own profits push Bitcoin to $120,000 while day traders blame the machines.",
+      "chars": 166
+    },
+    {
+      "id": "v07",
+      "dimension": "mechanism working capital float — $175,000",
+      "text": "In 2027, AI agents hold Bitcoin as working capital between jobs, and the float of a million small agents bidding at once every hour carries Bitcoin to $175,000 by autumn.",
+      "chars": 170
+    },
+    {
+      "id": "v08",
+      "dimension": "punchline fear fades — $90,000",
+      "text": "In 2027, the AI-and-quantum scare that crashed Bitcoin in December fades, and buyers return so fast Bitcoin reclaims $90,000 before the headlines catch up with the rebound.",
+      "chars": 172
+    },
+    {
+      "id": "v09",
+      "dimension": "punchline humans sell, AI buys — $160,000",
+      "text": "In 2027, humans keep selling Bitcoin every time it dips, AI agents keep buying it, and the scoreboard reads $160,000 with the machines quietly holding the coins for good.",
+      "chars": 170
+    },
+    {
+      "id": "v10",
+      "dimension": "structure date-first — $140,000",
+      "text": "By December 2027, an AI agent will have bought Bitcoin at the December low, sold nothing, and watched it reach $140,000 while its human owner kept checking the price.",
+      "chars": 166
+    },
+    {
+      "id": "v11",
+      "dimension": "structure first AI chief executive — $130,000",
+      "text": "In 2027, the first company run by an AI chief executive puts its treasury in Bitcoin, and the filing alone, signed by no human, lifts Bitcoin to $130,000 in a single week.",
+      "chars": 171
+    },
+    {
+      "id": "v12",
+      "dimension": "mechanism AI wages closed loop — $110,000",
+      "text": "In 2027, AI agents earn their wages in Bitcoin and spend them in Bitcoin, and the closed loop of machine pay lifts Bitcoin to $110,000 without a single bank in the loop.",
+      "chars": 169
+    },
+    {
+      "id": "v13",
+      "dimension": "punchline dip buyers not human — $180,000",
+      "text": "In 2027, the buyers catching every Bitcoin dip are no longer human, and AI agents bidding around the clock drive Bitcoin to $180,000 before Christmas while humans sleep.",
+      "chars": 169
+    },
+    {
+      "id": "v14",
+      "dimension": "number agent balances — $95,000",
+      "text": "In 2027, AI agents each hold a little Bitcoin for daily expenses, and their combined small balances push Bitcoin past $95,000 while every wallet stays tiny and none of them sell.",
+      "chars": 178
+    },
+    {
+      "id": "v15",
+      "dimension": "mechanism sovereign buying — $210,000",
+      "text": "In 2027, a small country first pays its AI compute bill in Bitcoin, other states copy it, and the sovereign buying wave carries Bitcoin to $210,000 before the year runs out.",
+      "chars": 173
+    },
+    {
+      "id": "v16",
+      "dimension": "structure crash-to-recovery contrast — $125,000",
+      "text": "Bitcoin crashed in December while AI took the blame, but in 2027 AI agents buy the fear itself, and Bitcoin closes the year at $125,000 with the sellers gone for good.",
+      "chars": 167
+    }
+  ]
+}
